@@ -172,7 +172,7 @@ with chat_tab:
     map_col, message_col = st.columns([0.9, 1.1], gap="large")
     with map_col:
         st.subheader("The town")
-        st.image("assets/tinyworld_map.png", use_container_width=True)
+        st.image("tinyworld_map.png", use_container_width=True)
         st.caption("3 agents · Clinic · Town hall · Market · Power station")
         st.markdown("**Current situation**")
         st.write(world_context(st.session_state.emergency))
